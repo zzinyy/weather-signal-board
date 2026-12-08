@@ -2880,10 +2880,46 @@
           "wind_speed_10m": 13.4
         }
       }
+    },
+    {
+      "reading": {
+        "signal_id": "seoul-temp",
+        "normalized_value": 6.7,
+        "unit": "°C",
+        "source_name": "Open-Meteo",
+        "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m,weather_code,wind_speed_10m&timezone=UTC",
+        "source_time": "2026-12-08T11:00:00Z",
+        "fetched_at": "2026-12-08T11:05:32.255Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-08"
+      },
+      "raw": {
+        "latitude": 37.55,
+        "longitude": 127,
+        "generationtime_ms": 0.09274482727050781,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 34,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h"
+        },
+        "current": {
+          "time": "2026-12-08T11:00",
+          "interval": 900,
+          "temperature_2m": 6.7,
+          "weather_code": 2,
+          "wind_speed_10m": 7.9
+        }
+      }
     }
   ],
   "collection_status": {
     "error_code": "none",
-    "attempted_at": "2026-12-07T08:43:45.425Z"
+    "attempted_at": "2026-12-08T11:05:31.976Z"
   }
 }
